@@ -137,12 +137,16 @@ compliance officer or a licensing board. If a rule here is out of date or wrong,
 
 ## More free tools for short video
 
+- [viewgum/short-video-ideas-by-business](https://github.com/viewgum/short-video-ideas-by-business): 486 short video ideas
+  for 81 kinds of small business as CSV and JSON, each linked to its industry page
 - [viewgum/skills](https://github.com/viewgum/skills): skills to deslop a script, check a hook, write post copy and check
   AI labels
 - [viewgum/short-form-video-specs](https://github.com/viewgum/short-form-video-specs): safe zones, lengths and caption limits
   for each app, with sources
 - [viewgum/shortform-preflight](https://github.com/viewgum/shortform-preflight): check a rendered file against each app's
   upload rules
+- [viewgum/safe-zones-extension](https://github.com/viewgum/safe-zones-extension): a browser extension that shades what each
+  app covers on a vertical video on any page
 
 ## Contributing
 
