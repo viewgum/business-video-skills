@@ -3,6 +3,8 @@
 Free short video plans for small businesses, and the ad and claim rules they post under. For TikTok, Instagram Reels,
 YouTube Shorts and Facebook Reels.
 
+Made by [ViewGum](https://viewgum.com).
+
 - **12 agent skills**, one for each of 12 industry groups. Give one a few lines about a business and it writes 15 video
   ideas made for that business, a 30-day posting calendar and a caption starter for each posting day.
 - **35 ad and claim rules** by industry, in YAML: what each source says, the practice for short videos, where it applies, the
