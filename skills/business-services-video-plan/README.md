@@ -59,7 +59,7 @@ node check.mjs my-script.txt
 
 | Practice | What the source says | Applies in | Source | Read |
 |---|---|---|---|---|
-| Never call a setup unhackable or breach-proof; show what a safeguard does. | Section 5 of the FTC Act declares unfair or deceptive acts or practices in or affecting commerce unlawful. | United States | [15 U.S. Code 45, Unfair methods of competition unlawful; prevention by Commission (FTC Act, section 5)](https://www.law.cornell.edu/uscode/text/15/45) | 2026-11-20 |
+| For IT services, never call a setup unhackable or breach-proof; show what a safeguard does. | Section 5 of the FTC Act declares unfair or deceptive acts or practices in or affecting commerce unlawful. | United States | [15 U.S. Code 45, Unfair methods of competition unlawful; prevention by Commission (FTC Act, section 5)](https://www.law.cornell.edu/uscode/text/15/45) | 2026-11-20 |
 
 Plus the rules every business meets: paid or gifted posts, material connections, fake reviews and copyright
 ([every-business.yaml](rules/every-business.yaml)). The full dataset, with explanations, is in [rules/](../../rules/README.md).
